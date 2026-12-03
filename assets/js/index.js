@@ -51,7 +51,7 @@ function supplementalBtns() {
       <!-- <span class="material-symbols-rounded" title="Watch our simulcast of 「IXのDOAXVV」!" onclick="{ window.open('https://youtu.be/3xriL4vBC-Q'); }">celebration</span> -->
       <span class="material-symbols-rounded" title="Listen to PRISM's theme &quot;Stolen&quot;!" onclick="{ xvvDialog('music', 'fgXv8wMl3h0'); }">music_note</span>
       <span newVersionNotifySuppressWhenPastMinor5 class="material-symbols-rounded" title="All the moments from the G.Mgr's first playthrough to the latest, revealed in v20240518.24.0!!" onclick="{ xvvDialog('newver'); }">release_alert</span>
-      <!-- <span class="material-symbols-rounded" title="Check out the newest event from DOAXVV!" onclick="{ xvvDialog('event', '${encodeURIComponent(`"gl", "event_gl_0834_261118_1_0_ec202c0fa7a63efbd517a7b8b29b9cc68d8ec2e4378dddec37c4c888668165f8_en"`)}'); }">celebration</span> -->
+      <span class="material-symbols-rounded" title="Check out the newest event from DOAXVV!" onclick="{ xvvDialog('event', '${encodeURIComponent(`"jp", "info/56224"`)}'); }">celebration</span>
     `);
   }
 }
@@ -77,7 +77,7 @@ function ytVodDialog(ytId, style) {
 }
 
 function cssChange() { // comment all to cancel changes
-  // document.querySelectorAll("header").forEach((hdr) => { hdr.setAttribute("style", "background: linear-gradient(#161224a0, #00000000);"); });
+  document.querySelectorAll("header").forEach((hdr) => { hdr.setAttribute("style", "background: linear-gradient(#5e0530a0, #00000000);"); });
   document.querySelectorAll(".headerWideLogo").forEach((hWL) => {
     // hWL.style.backgroundImage = "url('/assets/images/logo/MamaNyo19/MamaNyo19_2026.png')";
   });
@@ -123,16 +123,17 @@ function randomClr() {
     ["#4a4f63", "#ffffff", 200],
     ["#b39b89", "#161224", 300],
     ["#a33b4f", "#ffffff", 200],
-    ["#0066cc", "#ffffff", 200]
+    ["#0066cc", "#ffffff", 200],
+    ["#5e0530", "#ffffff", 200],
   ], rndClr = clrs[Math.floor(Math.random() * clrs.length)];
 
   // RANDOM PALETTE EVERY RELOAD, COMMENT IF EVENT-RELATED
-  document.querySelector("footer").setAttribute("style", `background-color: ${rndClr[0]}; color: ${rndClr[1]};`);
-  document.querySelectorAll("footer .footText").forEach((ftTxt) => { ftTxt.style.fontWeight = `${rndClr[2]}`; });
+  // document.querySelector("footer").setAttribute("style", `background-color: ${rndClr[0]}; color: ${rndClr[1]};`);
+  // document.querySelectorAll("footer .footText").forEach((ftTxt) => { ftTxt.style.fontWeight = `${rndClr[2]}`; });
 
   // EVENT-RELATED FOOTER COLOR CHANGE, UNCOMMENT TO ACTIVATE (SEE clrs FOR REFERENCES)
-  // document.querySelector("footer").setAttribute("style", `background-color: #161224; color: #ffffff;`);
-  // document.querySelectorAll("footer .footText").forEach((ftTxt) => { ftTxt.style.fontWeight = `200`; });
+  document.querySelector("footer").setAttribute("style", `background-color: #5e0530; color: #ffffff;`);
+  document.querySelectorAll("footer .footText").forEach((ftTxt) => { ftTxt.style.fontWeight = `200`; });
 
 }
 
