@@ -33,8 +33,8 @@ function jpMaint(sMt, sDy, sHh, sMm, eMt, eDy, eHh, eMm, tzz) {
   document.querySelector("#impt-ja_jp").setAttribute("style", `display: ${toggle[1]};`);
   document.querySelector("#impt-en_jp").setAttribute("style", `display: ${toggle[1]};`);
 
-  document.querySelector("#impt-ja_jp").innerHTML = "DOAXVV日本語版9周年「IXのDOAXVV」";
-  document.querySelector("#impt-en_jp").innerHTML = "DOAXVV Japanese @ 9: IXのDOAXVV";
+  document.querySelector("#impt-ja_jp").innerHTML = "総合34位のヴィーナスがデビュー";
+  document.querySelector("#impt-en_jp").innerHTML = "Debut of the 34th Overall Venus";
 
   // True Colors (comment to activate / deactivate)
   // document.querySelector("#impt-ja_jp").innerHTML = "True Colors～つくし～";
