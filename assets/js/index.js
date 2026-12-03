@@ -51,7 +51,7 @@ function supplementalBtns() {
       <!-- <span class="material-symbols-rounded" title="Watch our simulcast of 「IXのDOAXVV」!" onclick="{ window.open('https://youtu.be/3xriL4vBC-Q'); }">celebration</span> -->
       <span class="material-symbols-rounded" title="Listen to PRISM's theme &quot;Stolen&quot;!" onclick="{ xvvDialog('music', 'fgXv8wMl3h0'); }">music_note</span>
       <span newVersionNotifySuppressWhenPastMinor5 class="material-symbols-rounded" title="All the moments from the G.Mgr's first playthrough to the latest, revealed in v20240518.24.0!!" onclick="{ xvvDialog('newver'); }">release_alert</span>
-      <span class="material-symbols-rounded" title="Check out the newest event from DOAXVV!" onclick="{ xvvDialog('event', '${encodeURIComponent(`"gl", "event_gl_0834_261118_1_0_ec202c0fa7a63efbd517a7b8b29b9cc68d8ec2e4378dddec37c4c888668165f8_en"`)}'); }">celebration</span>
+      <!-- <span class="material-symbols-rounded" title="Check out the newest event from DOAXVV!" onclick="{ xvvDialog('event', '${encodeURIComponent(`"gl", "event_gl_0834_261118_1_0_ec202c0fa7a63efbd517a7b8b29b9cc68d8ec2e4378dddec37c4c888668165f8_en"`)}'); }">celebration</span> -->
     `);
   }
 }

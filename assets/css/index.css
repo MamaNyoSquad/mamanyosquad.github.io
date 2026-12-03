@@ -1,6 +1,6 @@
 .notFoundHead {
   background-color: #000000;
-  background-image: url("/assets/images/background/nyoBG.png");
+  background-image: url("/assets/images/background/2026/NYOTENGU_2026.png");
   background-size: cover;
   background-position: center 40%;
   background-repeat: no-repeat;
@@ -11,7 +11,7 @@
 
 .hero * { margin: 0; }
 .heroHead1-fhd {
-  background-image: url("/assets/images/hero/Elise_hero.jpg");
+  background-image: url("/assets/images/hero/Misaki_hero.jpg");
   background-size: 137.5%;
   background-position: center 40%;
   background-repeat: no-repeat;
@@ -30,7 +30,7 @@
 }
 
 .heroHead1-hd {
-  background-image: url("/assets/images/hero/Elise_hero.jpg");
+  background-image: url("/assets/images/hero/Misaki_hero.jpg");
   background-size: cover;
   background-position: 35% center;
   background-repeat: no-repeat;

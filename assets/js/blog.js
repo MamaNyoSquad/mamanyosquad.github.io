@@ -187,7 +187,7 @@ function replaceHeader() {
       </header>
       <header class="mobile">
         <div class="flexNav">
-          <img headerMobileLogo src="/assets/images/logo/MamaNyoSquad_mini.png" alt="#MamaNyoSquad" width="95px">
+          <img headerMobileLogo src="/assets/images/logo/MamaNyoSquad_mini_2026.png" alt="#MamaNyoSquad" width="95px">
           <div class="linkRefs">
             <span class="material-symbols-rounded" title="Go back to Home" onclick="{ window.location.replace('/'); }">home</span>
             <span class="material-symbols-rounded" title="Read more from the SquadMates" onclick="{ window.location.replace('/blog'); }">rss_feed</span>
