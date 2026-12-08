@@ -136,24 +136,3 @@ function randomClr() {
   document.querySelectorAll("footer .footText").forEach((ftTxt) => { ftTxt.style.fontWeight = `200`; });
 
 }
-
-function newVersionNotifySuppressWhenPastMinor5() {
-  const versionElement = document.querySelector("#siteVersion");
-  const notifyButtons = document.querySelectorAll("span[newVersionNotifySuppressWhenPastMinor5]");
-
-  if (!versionElement || notifyButtons.length === 0) return;
-
-  const versionText = versionElement.textContent.trim();
-  const versionParts = versionText.replace(/^v/, "").split(".");
-  if (versionParts.length < 3) return;
-
-  const minorVersion = versionParts[versionParts.length - 1];
-  if (!/^\d+$/.test(minorVersion)) return;
-
-  const minorNumber = Number.parseInt(minorVersion, 10);
-  const isPastMinor5 = minorNumber > 5;
-
-  if (isPastMinor5) {
-    notifyButtons.forEach((notifyButton) => notifyButton.remove());
-  }
-}
