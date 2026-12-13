@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-webver="v20240518.24.11">
   <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="#MamaNyoSquad">
     <title>Venus Island Clock</title>
     <link rel="icon" href="/assets/favicon.png" type="image/x-icon">
-    <link rel="apple-touch-icon" href="/assets/favicon.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/assets/faviconPWA.png" type="image/x-icon">
     <link rel="manifest" href="/manifest.json"> <!-- PWA -->
     <!-- <meta name="og:type" content="website">
     <meta name="og:title" content="#MamaNyoSquad">
     <meta name="og:image" content="https://mamanyosquad.github.io/assets/preview.png">
     <meta name="og:url" content="https://mamanyosquad.github.io">
-    <meta name="og:description" content="Enter the universe through the eyes of the Tengu! 💕">
+    <meta name="og:description" content="Delving into the universe through the eyes of the Tengu since 2020 💕">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:site" content="@MamaNyoSquad"> -->
     <meta name="theme-color" content="#161224">
@@ -39,18 +40,17 @@
       function start() {
         // start() args here
         clockUI();
-        yourTimeZone();
       }
     </script>
     <script type="text/javascript">
       // js args here
     </script>
   </head>
-  <body onload="init()">
+  <body onload="{ init(); }">
     <div class="headers"> <!-- header -->
       <header class="desktop">
         <div class="flexNav">
-          <img headerWideLogo src="/assets/images/logo/MamaNyoSquad_2024.png" alt="#MamaNyoSquad" width="190px">
+          <div class="headerWideLogo"></div>
         <div style="width: 380px; height: 19px;"></div>
         <span class="material-symbols-rounded" title="Go back to Home" onclick="{ window.location.replace('/'); }">home</span>
           </div>
@@ -58,7 +58,7 @@
       </header>
       <header class="mobile">
         <div class="flexNav">
-          <img headerMobileLogo src="/assets/images/logo/MamaNyoSquad_mini.png" alt="#MamaNyoSquad" width="95px">
+          <img headerMobileLogo src="/assets/images/logo/MamaNyoSquad_mini_2026.png" alt="#MamaNyoSquad" width="95px">
         <div style="width: 380px; height: 19px;"></div>
         <span class="material-symbols-rounded" title="Go back to Home" onclick="{ window.location.replace('/'); }">home</span>
         </div>
@@ -68,11 +68,11 @@
       <div>
         <p>Time in <b>Venus Island</b> now</p>
         <p venusIslandTime></p>
-        <p style="text-align: right; font-weight: bold;" viDate></p>
+        <p style="text-align: right; font-weight: 700;" viDate></p>
         <br><br>
-        <p>Your time zone: <span style="font-weight: bold;" yourTzFrmt></span></p>
+        <p>Your time zone: <span style="font-weight: 700;" yourTzFrmt></span></p>
         <p yourTz></p>
-        <p style="text-align: right; font-weight: bold;" yourTzDate></p>
+        <p style="text-align: right; font-weight: 700;" yourTzDate></p>
         <br><br>
         <button set12or24></button>
       </div>
@@ -85,10 +85,12 @@
           <i class="bi bi-youtube" alt="YouTube" title="Subscribe to YouTube: @MamaNyoSquad" onclick="{ window.open('https://youtube.com/@MamaNyoSquad'); }"></i>
           <i class="bi bi-envelope-at-fill" alt="Mail" title="Send an Email to mamanyosquad@outlook.com" onclick="{ window.open('mailto:mamanyosquad@outlook.com', '_self'); }"></i>
         </div>
-        <p class="footText"><span id="siteVersion">Fetching version...</span>&ensp;&#8226;&ensp;Licensed under <span onclick="{ showMIT(); }" style="cursor: pointer;">MIT</span></p>
+        <div class="halfSeparator"></div>
+        <p class="footText"><span id="siteVersion">Fetching version...</span>&ensp;&bull;&ensp;<span onclick="{ showMIT(); }" style="cursor: pointer;">Licensed under MIT</span></p>
         <p class="footText" style="display: none;"><span id="footTime" onclick="{ window.location.replace('/clock?format=12'); }">Fetching time...</span></p>
-        <br>
-        <p class="footText">©2020 #MamaNyoSquad&ensp;&#8226;&ensp;<a rel="noopener noreferrer" onclick="{ window.open('https://tbmassoc.github.io'); }" title="Visit tbmassoc's website">a proud brand of tbmassoc</a>&ensp;&#8226;&ensp;<a rel="noopener noreferrer" style="cursor: pointer;" onclick="{ window.location.replace('/policies'); }" title="Read our Site Policies on how we use assets">Site Policies</a></p>
+        <div class="halfSeparator"></div>
+        <p class="footText">©2020 #MamaNyoSquad&ensp;&bull;&ensp;<a rel="noopener noreferrer" onclick="{ window.open('https://tbmassoc.github.io'); }" title="Visit tbmassoc's website">a proud brand of tbmassoc</a>&ensp;&bull;&ensp;<a rel="noopener noreferrer" style="cursor: pointer;" onclick="{ window.location.replace('/policies'); }" title="Read our Site Policies on how we use assets">Site Policies</a></p>
+        <p class="footText"><span onclick="{ window.location.replace('/palette'); }">See all DOAXVV palette</span></p>
       </div>
     </footer>
   </body>

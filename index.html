@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-webver="v20240518.24.11">
   <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="#MamaNyoSquad">
-    <title>#MamaNyoSquad</title>
+    <title>#MamaNyoSquad @ 6</title>
     <link rel="icon" href="/assets/favicon.png" type="image/x-icon">
-    <link rel="apple-touch-icon" href="/assets/favicon.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/assets/faviconPWA.png" type="image/x-icon">
     <link rel="manifest" href="/manifest.json"> <!-- PWA -->
     <meta name="og:type" content="website">
     <meta name="og:title" content="#MamaNyoSquad">
     <meta name="og:image" content="https://mamanyosquad.github.io/assets/preview.png">
     <meta name="og:url" content="https://mamanyosquad.github.io">
-    <meta name="og:description" content="Enter the universe through the eyes of the Tengu! 💕">
+    <meta name="og:description" content="Delving into the universe through the eyes of the Tengu since 2020 💕">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:site" content="@MamaNyoSquad">
     <meta name="theme-color" content="#161224">
@@ -36,40 +37,46 @@
     <script type="text/javascript">
       function start() {
         // start() args here
-        // ytVodDialog("en9ioABcos4", "width: 950px; height: auto; aspect-ratio: 16 / 9;")
+        // ytVodDialog("en9ioABcos4", "width: 950px; height: auto; aspect-ratio: 16 / 9;");
       }
     </script>
     <script type="text/javascript">
       // js args here
     </script>
   </head>
-  <body onload="init()">
+  <body onload="{ init(); }">
     <div id="mobile-navPanel" class="mobile">
       <div class="btnOther"></div>
-      <!-- <span class="material-symbols-rounded" title="Go to Home" onclick="{ window.location.replace('/'); }">home</span> -->
-      <!-- <span class="material-symbols-rounded" title="See all involved events">event</span> -->
-      <span class="material-symbols-rounded" title="Discover #MamaNyoSquad Publishing" onclick="{ window.open('/publishing'); }">book</span>
-      <span class="material-symbols-rounded" title="Read more from the SquadMates" onclick="{ window.location.replace('/blog'); }">rss_feed</span>
-      <span class="material-symbols-rounded" title="Track all Maintenance Routines" onclick="{ window.location.replace('/maintenance'); }">build</span>
-      <span class="material-symbols-rounded closeNav" onclick="{ mobilePanelClose(); }">close</span>
+      <div class="btnPrimary">
+        <!-- <span class="material-symbols-rounded" title="Go to Home" onclick="{ window.location.replace('/'); }">home</span> -->
+        <!-- <span class="material-symbols-rounded" title="See all involved events">event</span> -->
+        <span class="material-symbols-rounded" title="Discover #MamaNyoSquad Publishing" onclick="{ window.open('/publishing'); }">book</span>
+        <span class="material-symbols-rounded" title="Read more from the SquadMates" onclick="{ window.location.replace('/blog'); }">rss_feed</span>
+        <span class="material-symbols-rounded" title="Track all Maintenance Routines" onclick="{ window.location.replace('/maintenance'); }">build</span>
+        <span class="material-symbols-rounded" title="All DOAXVV playthroughs from the G.Mgr!!" onclick="{ window.location.replace('/vods'); }">video_library</span>
+        <span class="material-symbols-rounded closeNav" onclick="{ mobilePanelClose(); }">close</span>
+      </div>
     </div>
     <div class="headers"> <!-- header -->
       <header class="desktop">
         <div class="flexNav">
-          <img headerWideLogo src="/assets/images/logo/MamaNyoSquad_2024.png" alt="#MamaNyoSquad" width="190px">
+          <div class="headerWideLogo"></div>
           <div class="linkRefs">
-            <div class="btnOther"></div>
-            <!-- <span class="material-symbols-rounded" title="Go to Home" onclick="{ window.location.replace('/'); }">home</span> -->
-            <!-- <span class="material-symbols-rounded" title="See all involved events">event</span> -->
-            <span class="material-symbols-rounded" title="Discover #MamaNyoSquad Publishing" onclick="{ window.open('/publishing'); }">book</span>
-            <span class="material-symbols-rounded" title="Read more from the SquadMates" onclick="{ window.location.replace('/blog'); }">rss_feed</span>
-            <span class="material-symbols-rounded" title="Track all Maintenance Routines" onclick="{ window.location.replace('/maintenance'); }">build</span>
+            <div class="btnOther" style="margin-right: 19px;"></div>
+            <div class="btnPrimary">
+              <!-- <span class="material-symbols-rounded" title="Go to Home" onclick="{ window.location.replace('/'); }">home</span> -->
+              <!-- <span class="material-symbols-rounded" title="See all involved events">event</span> -->
+              <span class="material-symbols-rounded" title="Discover #MamaNyoSquad Publishing" onclick="{ window.open('/publishing'); }">book</span>
+              <span class="material-symbols-rounded" title="Read more from the SquadMates" onclick="{ window.location.replace('/blog'); }">rss_feed</span>
+              <span class="material-symbols-rounded" title="Track all Maintenance Routines" onclick="{ window.location.replace('/maintenance'); }">build</span>
+              <span class="material-symbols-rounded" title="All DOAXVV playthroughs from the G.Mgr!!" onclick="{ window.location.replace('/vods'); }">video_library</span>
+            </div>
           </div>
         </div>
       </header>
       <header class="mobile">
         <div class="flexNav">
-          <img headerMobileLogo src="/assets/images/logo/MamaNyoSquad_mini.png" alt="#MamaNyoSquad" width="95px">
+          <img headerMobileLogo src="/assets/images/logo/MamaNyoSquad_mini_2026.png" alt="#MamaNyoSquad" width="95px">
           <div class="linkRefs">
             <span class="material-symbols-rounded" onclick="{ mobilePanelOpen(); }">menu</span>
           </div>
@@ -78,27 +85,67 @@
     </div>
     <iframe
       style="width: 100vw; height: 100vh; display: block;"
-      src="https://www.youtube-nocookie.com/embed/5ph4h0ZVX9s?playlist=5ph4h0ZVX9s&loop=1&controls=0&autoplay=1&mute=1&rel=0&showinfo=0&modestbranding=1&playsinline=1"
-      title="YouTube Player"
+      src="https://www.youtube-nocookie.com/embed/5mUDxabpjLg?playlist=5mUDxabpjLg&loop=1&controls=0&autoplay=1&mute=1&rel=0&showinfo=0&modestbranding=1&playsinline=1"
+      _src="https://www.youtube-nocookie.com/embed/videoseries?list=PLpHVxNVX3ZfXTSGB0EAlXUkkWaFTxibdw&loop=1&controls=0&autoplay=1&mute=1&rel=0&showinfo=0&modestbranding=1&playsinline=1"
+      title="#MamaNyoSquad YT Embed"
       frameborder="0"
       allow="autoplay"
+      referrerpolicy="strict-origin-when-cross-origin"
       loop>
     </iframe>
-    <div class="hero"> <!-- hero section -->
+    <!-- <div feed class="VenusIslandBG">
+      <div>
+        <div style="text-align: center;">
+          <img class="doaxvvAnniv" src="/assets/images/logo/doaxvv/anniv/IXのDOAXVV.png" alt="">
+          <br><br>
+          <h2>Onwards to the First Decade</h2>
+          <br>
+          <p>
+            &OpenCurlyDoubleQuote;The Venus Island has been enjoying its biggest moments
+            as it celebrates its 9th year of continuous operation! As the first decade
+            closes in, can the Venuses weigh in on ways to celebrate with a
+            bang?&CloseCurlyDoubleQuote;
+          </p>
+          <br>
+          <p>
+            DOAXVV (DEAD OR ALIVE Xtreme Venus Vacation) Japanese Edition has been a
+            staple in how we perceive the worlds beyond our screens for the past 9 years.
+            As we anticipate its first decade, are we all ready for more surprises that
+            the Venus Island can offer to the table?
+          </p>
+          <br>
+          <button onclick="{ window.open('https://www.gamecity.ne.jp/doaxvv/9th/program.html'); }">Get involved</button>
+          <button onclick="{ window.open('https://youtu.be/3xriL4vBC-Q'); }">From #MamaNyoLIVE</button>
+        </div>
+      </div>
+    </div> -->
+    <div class="hero" style="display: block;"> <!-- hero section -->
       <div class="hero-fhd">
         <div class="heroHead1-fhd">
           <div class="heroHead2-fhd">
             <div class="heroSlogan-fhd">
-              <img src="/assets/images/logo/entertheuniverse_2024.png" alt="Enter the universe">
+              <!-- <img src="/assets/images/logo/entertheuniverse_2024.png" alt="Enter the universe"> -->
+              <!-- <img src="/assets/images/chibi/prism6_xvvchibi.png" alt="PRISM 6"> -->
+              <img style="width: calc(19em * 1.25); height: auto; margin: 0 auto;" src="/assets/images/logo/MamaNyoAnniv/MamaNyo_6anniv.png" alt="#MamaNyoSquad @ 6">
               <br>
-              <h2>Our new look</h2>
+              <h2>
+                <span class="vvprism-text">PRISM 6</span> and a Nyo:
+                <br>
+                Ushering for a <span class="vvprism-text">Prism</span>atic Tomorrow
+              </h2>
               <br>
               <p>
-                After our continuous effort in R&D, we're excited to unveil our new web design
-                language to commemorate a new beginning as a Squad! 💕
+                <b>A Happy 6th Anniversary to #MamaNyoSquad!</b> We're getting ready to unveil
+                our "little tweak" that will cement our legacy as we embrace openness and
+                preservation!
               </p>
               <br>
-              <button onclick="{ headingDialog('/blog?article=20241206'); }">Read our approach</button>
+              <p>
+                As we slowly inch back to normal operation, we hope that these new
+                developments help us in our belief in appreciating all the things we do!
+              </p>
+              <!-- <br>
+              <button onclick="{ headingDialog('/blog?article=20241206'); }">Read our approach</button> -->
             </div>
           </div>
         </div>
@@ -108,73 +155,70 @@
           <div class="heroHead2-hd">
             <div class="heroSlogan-hd">
               <div class="viewSlogan-hd">
-                <img class="sloganLogo-hd" src="/assets/images/logo/entertheuniverse_2024.png" alt="Enter the universe">
+                <!-- <img class="sloganLogo-hd" src="/assets/images/logo/entertheuniverse_2024.png" alt="Enter the universe"> -->
+                <!-- <img class="sloganLogo-hd" src="/assets/images/chibi/prism6_xvvchibi.png" alt="PRISM 6"> -->
+                <img class="sloganLogo-hd" style="width: calc(19em * 1.25); height: auto; margin: 0 auto;" src="/assets/images/logo/MamaNyoAnniv/MamaNyo_6anniv.png" alt="#MamaNyoSquad @ 6">
                 <br>
               </div>
-              <h2>Our new look</h2>
+              <h2>
+                <span class="vvprism-text">PRISM 6</span> and a Nyo:
+                <br>
+                Ushering for a <span class="vvprism-text">Prism</span>atic Tomorrow
+              </h2>
               <br>
               <p>
-                After our continuous effort in R&D, we're excited to unveil our new web design
-                language to commemorate a new beginning as a Squad! 💕
+                <b>A Happy 6th Anniversary to #MamaNyoSquad!</b> We're getting ready to unveil
+                our "little tweak" that will cement our legacy as we embrace openness and
+                preservation!
               </p>
               <br>
-              <button onclick="{ headingDialog('/blog?article=20241206'); }">Read our approach</button>
+              <p>
+                As we slowly inch back to normal operation, we hope that these new
+                developments help us in our belief in appreciating all the things we do!
+              </p>
+              <!-- <br>
+              <button onclick="{ headingDialog('/blog?article=20241206'); }">Read our approach</button> -->
             </div>
           </div>
         </div>
       </div>
     </div>
-    <!-- <div feed>
+    <!-- <div feed style="
+      background-color: #06a8ff;
+      background-image: url('/assets/images/background/2026/VV_BLUE_2026.png');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      color: #161224;
+    ">
       <div>
         <div style="text-align: center;">
           <div class="annivColl">
-            <div class="annivOVL"></div>
-            <img src="/assets/images/annivCollection.png" alt="">
+            <img src="/assets/images/logo/MamaNyoAnniv/MamaNyo6th_Trai.png" alt="">
           </div>
           <br>
-          <h2>Celebrating our 4th Anniversary as a Collective</h2>
+          <h2>PRISM 6 and a Nyo</h2>
           <br>
           <p>
-            #MamaNyoSquad has been constantly innovating to relive the hype of DEAD OR
-            ALIVE through Venus Vacation and beyond. With the 4th Inception Anniversary,
-            the ever-shining Prism continues to shine even brighter than before!
+            As we slowly return to normal operations, we still have a commitment to make:
+            <b>
+              To present the annual keynotes that matter to the continuous operation of
+              the Venus Island.
+            </b>
+            And despite our production delays, our backbone remains firm.
           </p>
           <br>
           <p>
-            Together with Nyotengu and the fellow Venuses, let's continue on our promise
-            of continuous preservation of DOA's memories through our creative efforts!
+            As we prepare to present the 5th and 6th Inception Anniversaries at the same
+            time, we're slowly transforming how we present the Venus Island going forward!
           </p>
           <br>
-          <button style="margin: 9.5px 1.9px 1.9px 1.9px;" onclick="ytVodDialog('PuIJe3EaRzU', 'width: 950px; height: auto; aspect-ratio: 16 / 9;')">Watch the full Keynote</button>
-          <button style="margin: 9.5px 1.9px 28.5px 1.9px;" onclick="xvvDialog('transcript', '20241206_4anniv_transcript.pdf')">Presenter's Transcript</button>
+          <button onclick="{ ytVodDialog('PuIJe3EaRzU', 'width: 950px; height: auto; aspect-ratio: 16 / 9;'); }">Watch the full Keynote</button>
+          <button onclick="{ xvvDialog('transcript', '20241206_4anniv_transcript.pdf'); }">Presenter's Transcript</button>
+          <button onclick="{ window.open('/blog?article=20251206'); }">Development Blog</button>
         </div>
       </div>
     </div> -->
-    <div feed class="VenusIslandBG">
-      <div>
-        <div style="text-align: center;">
-          <img class="doaxvvAnniv" src="/assets/svg/logo/doaxvv/anniv/8nfinityのDOAXVV.svg" alt="">
-          <br><br>
-          <h2>The Venus Island turns 8!</h2>
-          <br>
-          <p>
-            <b>15 Nov 2017</b>, the day the Venus Island was first introduced to the world
-            through its immersive experience following the debut of Dead or Alive Xtreme
-            Venus Vacation (Japanese Edition). The following years that came afterward
-            were filled with countless memories, events, and collaborations that made the
-            island a beloved destination for current and future Venuses to come.
-          </p>
-          <br>
-          <p>
-            Its prismatic legacy still remained as it redefined its own legacy -- a legacy
-            noteworthy of its charismatic beauty that came from within.
-          </p>
-          <br>
-          <button style="margin: 9.5px 1.9px 28.5px 1.9px;" onclick="{ window.open('https://www.gamecity.ne.jp/doaxvv/8th/program.html'); }">Get involved</button>
-          <button style="margin: 9.5px 1.9px 28.5px 1.9px;" onclick="{ window.open('https://youtu.be/lKRqro-lgTM'); }">From #MamaNyoLIVE</button>
-        </div>
-      </div>
-    </div>
     <footer> <!-- footer -->
       <div id="footPage">
         <div>
@@ -183,10 +227,12 @@
           <i class="bi bi-youtube" alt="YouTube" title="Subscribe to YouTube: @MamaNyoSquad" onclick="{ window.open('https://youtube.com/@MamaNyoSquad'); }"></i>
           <i class="bi bi-envelope-at-fill" alt="Mail" title="Send an Email to mamanyosquad@outlook.com" onclick="{ window.open('mailto:mamanyosquad@outlook.com', '_self'); }"></i>
         </div>
-        <p class="footText"><span id="siteVersion">Fetching version...</span>&ensp;&#8226;&ensp;Licensed under <span onclick="{ showMIT(); }" style="cursor: pointer;">MIT</span></p>
+        <div class="halfSeparator"></div>
+        <p class="footText"><span id="siteVersion">Fetching version...</span>&ensp;&bull;&ensp;<span onclick="{ showMIT(); }" style="cursor: pointer;">Licensed under MIT</span></p>
         <p class="footText"><span id="footTime" onclick="{ window.location.replace('/clock?format=12'); }">Fetching time...</span></p>
-        <br>
-        <p class="footText">©2020 #MamaNyoSquad&ensp;&#8226;&ensp;<a rel="noopener noreferrer" onclick="{ window.open('https://tbmassoc.github.io'); }" title="Visit tbmassoc's website">a proud brand of tbmassoc</a>&ensp;&#8226;&ensp;<a rel="noopener noreferrer" style="cursor: pointer;" onclick="{ window.location.replace('/policies'); }" title="Read our Site Policies on how we use assets">Site Policies</a></p>
+        <div class="halfSeparator"></div>
+        <p class="footText">©2020 #MamaNyoSquad&ensp;&bull;&ensp;<a rel="noopener noreferrer" onclick="{ window.open('https://tbmassoc.github.io'); }" title="Visit tbmassoc's website">a proud brand of tbmassoc</a>&ensp;&bull;&ensp;<a rel="noopener noreferrer" style="cursor: pointer;" onclick="{ window.location.replace('/policies'); }" title="Read our Site Policies on how we use assets">Site Policies</a></p>
+        <p class="footText"><span onclick="{ window.location.replace('/palette'); }">See all DOAXVV palette</span></p>
       </div>
     </footer>
   </body>
