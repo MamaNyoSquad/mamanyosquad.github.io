@@ -1,19 +1,21 @@
 # Simple workflow for deploying static content to GitHub Pages
 name: Deploy changes to mamanyosquad.github.io
-run-name: ${{ github.event.head_commit.message || 'Manual deployment' }}
+run-name: ${{ github.event.pull_request.title || 'Manual deployment' }}
 
 on:
-  # Runs when a commit is pushed to the deployment branch.
-  push:
+  # Runs only for merged PRs targeting the deployment branch.
+  pull_request_target:
     branches: ["deploy"]
+    types: ["closed"]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# Workflow-level permissions for finding the PR associated with a pushed commit.
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pull-requests: read
+  pages: write
+  id-token: write
 
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
@@ -22,40 +24,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check-deploy-label:
-    runs-on: ubuntu-latest
-    outputs:
-      deploy: ${{ steps.check.outputs.deploy }}
-    steps:
-      - name: Check associated PR label
-        id: check
-        uses: actions/github-script@v7
-        with:
-          script: |
-            if (context.eventName !== 'push') {
-              core.setOutput('deploy', 'false');
-              return;
-            }
-
-            const { data: pullRequests } = await github.rest.repos.listPullRequestsAssociatedWithCommit({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              commit_sha: context.sha,
-            });
-            const shouldDeploy = pullRequests.some((pullRequest) =>
-              pullRequest.merged_at &&
-              pullRequest.base.ref === 'deploy' &&
-              pullRequest.labels.some((label) => label.name === 'DEPLOY')
-            );
-            core.setOutput('deploy', shouldDeploy ? 'true' : 'false');
-
+  # Single deploy job since we're just deploying
   deploy:
-    needs: check-deploy-label
-    if: github.event_name == 'workflow_dispatch' || needs.check-deploy-label.outputs.deploy == 'true'
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
+    if: github.event_name == 'workflow_dispatch' || (github.event.pull_request.merged == true && contains(github.event.pull_request.labels.*.name, 'DEPLOY'))
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
