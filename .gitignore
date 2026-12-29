@@ -1,0 +1,10 @@
+# main folder exclusions (per-profile or org)
+
+.github-public/
+MamaNyoLive/
+mamanyosquad-preview/
+MamaNyoVotesPH/
+publishing/
+venusislanddotent/
+VenusVacationCollection/
+vidiaries-app/
