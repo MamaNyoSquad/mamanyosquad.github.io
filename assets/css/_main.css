@@ -71,3 +71,5 @@ html {
   -moz-background-clip: text;
   background-clip: text;
 }
+/* only applies to words where .vvprism-text ovelaps */
+.vvprism-word { white-space: nowrap; }
